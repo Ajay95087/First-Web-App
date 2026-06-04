@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> industries || Born To Code IT Solutions Private Limited</title>
+<link rel="icon" href="image/sudo.png">
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background:#f9f9f9;
+    color:#333;
+}
+
+
+/* ================= HEADER ================= */
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:5px 5%;
+    background:#fff;
+    border-bottom:2px solid #ff6f1c;
+    flex-wrap:wrap;
+}
+
+
+.logo img{
+    height:90px;
+}
+
+
+nav{
+    display:flex;
+    gap:8px;
+}
+
+
+nav a{
+    text-decoration:none;
+    padding:6px 14px;
+    border-radius:20px;
+    border:2px solid #ff6f1c;
+    color:#ff6f1c;
+    font-weight:bold;
+    transition:.3s;
+}
+
+
+nav a:hover{
+    background:#ff6f1c;
+    color:#fff;
+}
+
+
+/* ===== HAMBURGER ===== */
+.menu-toggle{
+    display:none;
+    font-size:32px;
+    cursor:pointer;
+    color:#ff6f1c;
+    margin-left:auto;
+}
+
+/* ===== BANNER ===== */
+.banner{
+    height:300px;
+    background:url(https://image2url.com/r2/bucket1/images/1767953830118-2a0027a7-8b50-4695-9810-21eddd3f9e89.blob)
+    no-repeat center/cover;
+}
+
+
+.banner h1{
+    padding:80px 20px;
+    text-align:no-repeat /center;
+    font-size:70px;
+    font-weight:600;
+}
+
+/* ===== CONTENT ===== */
+.content-section{
+    background:#fff;
+    padding:80px 8%;
+}
+
+
+.content-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+
+.content-text{
+    flex:1;
+}
+
+
+.content-text h2{
+    font-size:30px;
+    font-weight:700;
+    color:#ff6f1c;
+    line-height:1.3;
+}
+
+
+.content-text p{
+    margin-top:20px;
+    font-size:15px;
+    line-height:1.7;
+    color:#555;
+}
+
+
+.content-text button{
+    margin-top:25px;
+    padding:12px 28px;
+    border:none;
+    background:#ff6f1c;
+    color:#fff;
+    font-size:15px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+
+.content-image{
+    flex:1;
+    text-align:right;
+}
+
+
+.content-image img{
+    max-width:100%;
+    border-radius:6px;
+}
+/* ===== IMAGE SECTION FIX ===== */
+.image-section{
+    width:100%;
+    overflow:hidden;
+}
+
+
+.image-section img{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:cover;
+}
+
+/* ===== BENEFITS SECTION ===== */
+.benefits-section{
+    background:#fff;
+    padding:80px 8%;
+    text-align:center;
+}
+
+
+.benefits-section .small-title{
+    color:#ff6f1c;
+    font-size:30px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+
+.benefits-section h2{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:60px;
+    color:#0b1c39;
+}
+
+
+.benefits-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:50px;
+}
+
+
+.benefit-box{
+    text-align:left;
+}
+
+
+.benefit-box .icon{
+    font-size:32px;
+    color:#0b1c39;
+    margin-bottom:15px;
+}
+
+
+.benefit-box h4{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+
+.benefit-box p{
+    font-size:14px;
+    color:#666;
+    line-height:1.6;
+}
+
+
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: linear-gradient(135deg, #1b2430, #2c3e50);
+    color: #cfd8dc;
+    padding: 60px 8% 30px;
+    position: relative;
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+
+.footer-box h3 {
+    color: #ff6f1c;
+    margin-bottom: 18px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+
+.footer-box p,
+.footer-box a {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cfd8dc;
+    text-decoration: none;
+}
+
+
+.footer-box a:hover {
+    color: #ff6f1c;
+}
+
+
+.footer-box strong {
+    color: #fff;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+
+.social-icons a {
+    width: 32px;
+    height: 32px;
+    background: #ff6f1c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+.social-icons a:hover {
+    background: #fff;
+    color: #ff6f1c;
+}
+
+
+/* ===== MOBILE  RESPONSIVE ===== */
+@media (max-width: 426px) {
+    .menu-toggle {
+        display: flex;
+        position: fixed;
+        top: 12px;
+        right: 16px;
+        z-index: 1001;
+        background: #fff;
+        padding: 6px;
+        border-radius: 4px;
+    }
+
+
+    header {
+        position: relative;
+        z-index: 1000;
+    }
+
+
+    nav {
+        position: fixed;
+        top: 55px;
+        left: 0;
+        z-index: 1000;
+    }
+}
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+
+
+    .menu-toggle{
+        display:block;
+    }
+
+
+    nav{
+        width:100%;
+        display:none;
+        flex-direction:column;
+        align-items:center;
+        background:#fff;
+        padding:15px 0;
+        border-top:1px solid #ddd;
+    }
+
+
+    nav a{
+        width:40%;
+        text-align:center;
+        margin:8px 0;
+        padding:12px;
+    }
+
+
+    nav.active{
+        display:flex;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+
+<header>
+    <div class="logo">
+        <img src="image/sudo.png" alt="Logo">
+    </div>
+
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="industries.html">Industries</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+
+<!-- BANNER -->
+
+
+<section class="banner">
+    <h1>Retail & E-commerce</h1>
+</section>
+
+
+<!-- CONTENT -->
+
+
+<section class="content-section">
+    <div class="content-wrapper">
+
+
+        <div class="content-text">
+            <h2>
+                Sustainable Loyalty.<br>
+                Fascinating Customer<br>
+                Experience. Agile Digital<br>
+                Transformation
+            </h2>
+
+
+            <p>
+                Sustainable Loyalty in retail fosters a captivating customer experience
+                through agile retail management solutions, building lasting customer
+                connections while embracing eco-friendly practices for long-term
+                business success.
+            </p>
+
+
+            <button>Our Services</button>
+        </div>
+
+
+        <div class="content-image">
+            <img src="image/Customer-Experience.jpg">
+        </div>
+
+
+    </div>
+</section>
+
+
+<!-- IMAGE SECTION -->
+
+
+<section class="image-section">
+    <img src="image/Solutions.jpg" alt="Solutions">
+</section>
+
+
+<!--  benefits-section  -->
+
+
+<section class="benefits-section">
+
+
+    <div class="small-title">Best Services</div>
+    <h2>Benefits Of Born To Code IT Solutions</h2>
+
+
+    <div class="benefits-grid">
+
+
+        <div class="benefit-box">
+            <div class="icon">📦</div>
+            <h4>Improved Customer Experience</h4>
+            <p>
+                Tailored retail management systems to enhance customer
+                satisfaction and loyalty.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">⏱️</div>
+            <h4>Inventory Optimization</h4>
+            <p>
+                Smart inventory management for reduced costs and increased sales.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">💻</div>
+            <h4>Data-Driven Insights</h4>
+            <p>
+                Access to valuable data and analytics for informed decision-making.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">👤</div>
+            <h4>Multi-Channel Integration</h4>
+            <p>
+                Seamlessly connect online and offline sales channels for a unified
+                shopping experience.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">💡</div>
+            <h4>Scalability</h4>
+            <p>
+                Solutions that grow with your business, adapting to changing needs.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">💎</div>
+            <h4>Cost Savings</h4>
+            <p>
+                Reduction in operational costs and improved resource allocation.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">✔️</div>
+            <h4>Compliance and Security</h4>
+            <p>
+                Our e-commerce management systems ensure regulatory compliance
+                and data security.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">❤️</div>
+            <h4>Competitive Advantage</h4>
+            <p>
+                Stay ahead in the market with innovative retail solutions.
+            </p>
+        </div>
+
+
+        <div class="benefit-box">
+            <div class="icon">🎮</div>
+            <h4>Customization</h4>
+            <p>
+                Tailor solutions to meet the unique needs of your retail business.
+            </p>
+        </div>
+
+
+    </div>
+</section>
+
+
+<!--Footer-->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>COMPANY</h3>
+            <p>Home<br>
+                <p>About Us<br></p>
+            <p>Industries<br></p>
+            <p>Services<br></p>
+            <p>Contact Us<br></p>
+        </div>
+        <div class="footer-box">
+            <h3>HEAD OFFICE</h3>
+            <p>
+                <strong>BORN TO CODE IT SOLUTIONS</strong><br>
+                H. No -26  , Block- C,<br>
+                Chandra Park Area,<br>
+                New Delhi.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>CONTACT</h3>
+            <p><strong>CALL US</strong><br>
+                <a href="+91 939585 3427">+91 939585 3427</a>
+            </p>
+            <br>
+            <p><strong>MAIL US</strong><br>
+                <a href="mailto:enquiries@borntocode.com">info@borntocodeitsolutions.com
+                </a>
+            </p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ajay-kumar-0b2a662b5" target="_blank">in</a>
+                <a href="https://www.facebook.com/Marco.95087" target="_blank">f</a>
+                <a href="https://www.instagram.com/borntocode" target="_blank">ig</a>
+                <a href="https://twitter.com/borntocode" target="_blank">x</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- JS -->
+<script>
+    
+function toggleMenu(){
+    document.getElementById("nav-menu").classList.toggle("active");
+}
+</script>
+</body>
+</html>
+

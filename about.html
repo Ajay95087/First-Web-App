@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Born To Code IT Solutions</title>
+<link rel="icon" href="image/sudo.png">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:5px 5%;
+    background:#fff;
+    border-bottom:2px solid #ff6f1c;
+    flex-wrap:wrap;
+}
+
+.logo img{
+    height:90px;
+}
+
+nav{
+    display:flex;
+    gap:8px;
+}
+
+nav a{
+    text-decoration:none;
+    padding:6px 14px;
+    border-radius:20px;
+    border:2px solid #ff6f1c;
+    color:#ff6f1c;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#ff6f1c;
+    color:#fff;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:32px;
+    cursor:pointer;
+    color:#ff6f1c;
+    margin-left:auto;
+}
+
+/* ===== HERO ===== */
+.about-hero{
+    display:flex;
+    align-items:center;
+    padding:60px 70px;
+    gap:60px;
+}
+
+.about-img img{
+    width:100%;
+    border-radius:10px;
+}
+
+.about-text h1{
+    font-size:48px;
+    color:#ff6f1c;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    font-size:16px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:18px;
+}
+
+.about-text button{
+    padding:14px 30px;
+    border:none;
+    background:#ff6f1c;
+    color:#fff;
+    font-size:15px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* ===== HOW WE WORK ===== */
+.how{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.how h2{
+    font-size:44px;
+    color:#ff6f1c;
+    margin-bottom:60px;
+}
+
+.work-boxes{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    padding:0 60px;
+}
+
+.work img{
+    width:80px;
+    margin-bottom:20px;
+}
+
+.work h3{
+    color:#ff6f1c;
+    margin-bottom:15px;
+}
+
+.work p{
+    font-size:15px;
+    color:#666;
+    line-height:1.6;
+}
+
+/* ===== WHY CHOOSE US ===== */
+.why-choose{
+    padding:80px 60px;
+    background:#f7f7f7;
+}
+
+.why-container{
+    display:flex;
+    align-items:center;
+    gap:100px;
+}
+
+.why-text{
+    flex:1;
+}
+
+.why-text h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.why-sub{
+    font-size:16px;
+    color:#666;
+    margin-bottom:40px;
+    line-height:1.7;
+}
+
+.why-item{
+    display:flex;
+    gap:18px;
+    margin-bottom:30px;
+}
+
+.why-item span{
+    width:40px;
+    height:40px;
+    background:#ffe4d6;
+    color:#ff6f1c;
+    font-weight:bold;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.why-item h4{
+    margin: bottom 8px;
+}
+
+.why-item p{
+    font-size:15px;
+    color:#666;
+    line-height:1.6;
+}
+
+.why-image{
+    flex:0.9;
+    flex-shrink: 1;
+    background:#346f7d;
+    padding:15px;
+    border-radius:16px;
+    max-width:250px;
+}
+
+.why-image img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+    border-radius:12px;
+    transform:rotate(-2deg);
+}
+
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: linear-gradient(135deg, #1b2430, #2c3e50);
+    color: #cfd8dc;
+    padding: 60px 8% 30px;
+    position: relative;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.footer-box h3 {
+    color: #ff6f1c;
+    margin-bottom: 18px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.footer-box p,
+.footer-box a {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cfd8dc;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    color: #ff6f1c;
+}
+
+.footer-box strong {
+    color: #fff;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    width: 32px;
+    height: 32px;
+    background: #ff6f1c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #fff;
+    color: #ff6f1c;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    nav{
+        width:100%;
+        display:none;
+        flex-direction:column;
+        align-items:center;
+        background:#fff;
+        padding:15px 0;
+        border-top:1px solid #ddd;
+    }
+
+    nav a{
+        width:40%;
+        text-align:center;
+        margin:8px 0;
+        padding:12px;
+    }
+
+    nav.active{
+        display:flex;
+    }
+
+    .about-hero,
+    .why-container{
+        flex-direction:column;
+        padding:40px 20px;
+    }
+
+    .work-boxes{
+        flex-direction:column;
+        gap:40px;
+    }
+
+    .why-text h2{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">
+        <img src="image/sudo.png" alt="Logo">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="industries.html">Industries</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="about-hero">
+    <div class="about-img">
+        <img src="image/tech.jpg">
+    </div>
+
+    <div class="about-text">
+        <h1>Experience Redefined</h1>
+        <p>
+            For over 15 years Born To Code IT Solutions has supported businesses
+            with intelligent cloud solutions, data-driven automation and modern
+            digital services.
+        </p>
+        <button>See Our Services</button>
+    </div>
+</section>
+
+<section class="how">
+    <h2>How We Work</h2>
+
+    <div class="work-boxes">
+        <div class="work">
+            <img src="image/Discover.png">
+            <h3>Discover</h3>
+            <p>We analyze your business challenges.</p>
+        </div>
+
+        <div class="work">
+            <img src="image/Collaborate.png">
+            <h3>Collaborate</h3>
+            <p>We build scalable solutions together.</p>
+        </div>
+
+        <div class="work">
+            <img src="image/Support.png">
+            <h3>Support</h3>
+            <p>Continuous support for long-term success.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why-choose">
+    <div class="why-container">
+        <div class="why-text">
+            <h2>Why Choose Born To Code</h2>
+            <p class="why-sub">
+                Empowering businesses with innovation, intelligence, and
+                impact-driven digital solutions.
+            </p>
+            <div class="why-item">
+                <span>1</span>
+                <div>
+                    <h4>Expertise That Delivers Results</h4>
+                    <p>Technology, strategy and innovation that create measurable outcomes.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <span>2</span>
+                <div>
+                    <h4>Intelligent & Secure Solutions</h4>
+                    <p>AI-driven automation with enterprise-grade security.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <span>3</span>
+                <div>
+                    <h4>Client-Focused Partnership</h4>
+                    <p>Long-term collaboration built on trust and results.</p>
+                </div>
+            </div>
+        </div>
+        <div class="why-image">
+            <img src="image/pexels.jpg">
+        </div>
+    </div>
+</section>
+
+<!--Footer-->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>COMPANY</h3>
+            <p>Home<br>
+                <p>About Us<br></p>
+            <p>Industries<br></p>
+            <p>Services<br></p>
+            <p>Contact Us<br></p>
+        </div>
+        <div class="footer-box">
+            <h3>HEAD OFFICE</h3>
+            <p>
+                <strong>BORN TO CODE IT SOLUTIONS</strong><br>
+                H. No -26  , Block- C,<br>
+                Chandra Park Area,<br>
+                New Delhi.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>CONTACT</h3>
+                <p><strong>CALL US</strong><br>
+                    <a href="+91 939585 3427">+91 939585 3427</a>
+                </p>
+            <br>
+            <p><strong>MAIL US</strong><br>
+                <a href="mailto:enquiries@borntocode.com">info@borntocodeitsolutions.com
+                </a>
+            </p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ajay-kumar-0b2a662b5"target="_blank">in</a>
+                <a href="https://www.facebook.com/Marco.95087" target="_blank">f</a>
+                <a href="#">ig</a>
+                <a href="#">x</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("nav-menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
